@@ -1,0 +1,96 @@
+
+ZinduaPages — Launch Better. Convert More.
+
+A Project by Nadia Yasmin Almed
+
+---
+
+The Problem I Solve for Every Product Launch
+
+Every product needs a landing page. Every service needs a signup page. Every brand needs an introduction. But building these pages from scratch means designing a hero section, laying out features, writing calls to action, making it responsive, testing on mobile, optimizing for conversion — all before you've written a single line about your actual product.
+
+Most developers end up using generic templates that look like every other startup's website. Or they spend weeks designing something custom that still doesn't convert as well as it should. The templates that exist are either too complex (full page builders) or too simple (a single unstyled component). What's missing is a collection of professional, conversion-optimized landing pages that are ready to customize and deploy — pages designed by someone who understands both design and conversion.
+
+I built ZinduaPages to fill that gap.
+
+---
+
+What It Is
+
+ZinduaPages is a collection of responsive landing page templates built specifically for the MwendaSoft ecosystem. Six templates cover the most common launch scenarios: Product Launch for SaaS products and apps, Service Signup for consulting and agencies, Brand Story for company About pages, Coming Soon for pre-launch hype, Portfolio Showcase for creative work, and Pricing Page for tier comparison. Two templates are fully built with complete sections — navigation, hero, features, forms, and footers. Four templates have starter code ready with the structure in place.
+
+Each template uses MwendaSoft's brand colors — deep indigo and purple — with clean typography and generous spacing. The design is professional without being flashy, modern without being trendy. These are pages that inspire trust.
+
+The name comes from "Zindua" — Swahili for "launch" or "unveil" — combined with "Pages." These pages exist for one reason: to help you launch.
+
+---
+
+How It Works (Step by Step)
+
+Step 1: You browse the gallery.
+
+Six template cards appear in a responsive grid. Each card shows a gradient preview with an emoji icon, the template name, and a one-line description of what it's best for. The gradient colors hint at the template's personality — blue-purple for product launches, green-yellow for services, purple-pink for brand stories, dark for coming soon pages. Click any card to select it.
+
+Step 2: You preview the template live.
+
+Selected templates render as a full live preview below the gallery. The Product Launch template shows a complete landing page — navigation with links, hero section with headline and dual CTAs, three-column feature grid, and a dark footer with copyright. The Service Signup template shows a four-step process with numbered indicators and a contact form. You can scroll through the entire page to see how it flows.
+
+Step 3: You get the code.
+
+Click "Get Code" and a dark-themed code block appears with the complete React component. The code is self-contained — one component with inline styles, no external dependencies beyond React. It includes the MwendaSoft branding as a starting point. Copy it with one click, paste it into your project, and customize the content — replace the headlines, update the CTAs, add your own features.
+
+Step 4: You customize and deploy.
+
+Change the company name. Swap the colors if you want. Add your own sections. The template gives you the structure — you fill in the substance. Deploy to Vercel, Netlify, or any static host. Your landing page is live.
+
+---
+
+The Two Fully Built Templates
+
+Product Launch — A classic SaaS landing page. The navigation has links for Features, Pricing, and Docs, plus a "Get Started" button. The hero uses a blue-purple gradient background with a bold headline, supporting text, and two CTA buttons — a filled primary button and an outlined secondary button. The features section has three cards in a responsive grid, each with an emoji icon, title, and description. The footer is dark with copyright text. This template works for any digital product.
+
+Service Signup — A consulting or agency landing page. The navigation is simpler — just the logo and a "Contact Us" button. The hero leads with a warm, collaborative headline. Below it, a four-step process shows how the engagement works — Discovery, Proposal, Development, Launch — each with a large purple number, title, and description. A contact form sits at the bottom with fields for name, email, and project description. This template works for any service business that wants to convert visitors into leads.
+
+---
+
+The Four Templates With Starter Code
+
+Brand Story — For company About pages. Starter code includes a hero with mission statement and a placeholder for team and values sections. The purple-pink gradient gives it a warm, human feel.
+
+Coming Soon — For pre-launch hype. Starter code includes a dark gradient background, countdown timer structure, email capture form, and social links. The dark theme creates anticipation.
+
+Portfolio Showcase — For creative work. Starter code includes a project grid layout with placeholder cards and a testimonials section. The warm gradient suits visual portfolios.
+
+Pricing Page — For SaaS pricing. Starter code includes a tier comparison structure with feature tables and an FAQ section. The cool gradient feels professional and analytical.
+
+---
+
+How It Completes the Design Suite
+
+ZinduaPages is the eighth and final project in Nadia's portfolio. It's the culmination of everything that came before it. The colors in these templates come from the kind of scales Prismara generates. The typography follows the principles Cadentia teaches. The spacing uses the system ModuliGrid defines. The icons could come from Iconarium. The charts that might appear in a pricing page could come from Takwimara. The narrative structure could follow Narravista's pattern.
+
+This is the point of a design system. The tools build the tokens. The tokens build the components. The components build the pages. ZinduaPages demonstrates the entire system working together in a real, deployable product.
+
+---
+
+What This Project Taught Me
+
+Building ZinduaPages taught me that landing pages are fundamentally about trust. Every element — the logo, the headline, the CTA buttons, the testimonials, the footer — either builds trust or erodes it. A well-designed landing page makes the product feel credible before the visitor knows anything about it. A poorly designed one makes even the best product feel amateur.
+
+I also learned that templates should be starting points, not finished products. The code is deliberately simple — one component, inline styles, no complex state management. This makes it easy to understand, modify, and extend. A developer who's never seen the template before should be able to customize it in minutes.
+
+And I confirmed that six templates is the right number. Two fully built to show what's possible. Four with starter code to show the vision. Not so many that the gallery feels overwhelming. Not so few that it feels incomplete. Just enough to cover the most common launch scenarios.
+
+---
+
+Technologies
+
+React, Framer Motion, TailwindCSS, Vite
+
+---
+
+About the Builder
+
+I came to tech through design, not computer science. HTML, CSS, and JavaScript were my first languages — I still believe they're the most important ones to learn. I design in Figma and build in React and TailwindCSS. My rule is simple: complexity belongs to the system, clarity belongs to the user.
+
+ZinduaPages is the eighth and final project in my MwendaSoft portfolio. It brings together everything I've built — colors, typography, spacing, icons, charts, data stories — into deployable pages that launch real products. Because in the end, design isn't about tools. It's about what those tools help you create.

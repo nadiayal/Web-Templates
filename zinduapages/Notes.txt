@@ -1,0 +1,5 @@
+npm create vite@latest zinduapages -- --template react
+cd zinduapages
+npm install framer-motion
+npm install -D tailwindcss@^3 postcss autoprefixer
+npx tailwindcss init -p
